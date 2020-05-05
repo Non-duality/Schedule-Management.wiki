@@ -8,5 +8,5 @@ Python 터미널에서 아래 명령어를 입력하면 해당 모듈을 다운�
 ```
 pip install PyQt5
 ```
-[PyQt5 한국어 위키 주소] (https://wikidocs.net/book/2165)
+[PyQt5 한국어 위키 주소] (https://wikidocs.net/book/2165)  
 [PyQt5 ?] (https://github.com/Non-duality/Schedule-Management/wiki/PyQt5)
