@@ -17,7 +17,7 @@ Python 터미널에서 아래 명령어를 입력하면 해당 모듈을 다운�
 pip install python-telegram-bot
 ```
 [Telegram_bot github 주소] (https://github.com/python-telegram-bot/python-telegram-bot)  
-[Telegram_bot ?] (https://github.com/Non-duality/Schedule-Management/wiki/[Telegram_bot)
+[Telegram_bot ?] (https://github.com/Non-duality/Schedule-Management/wiki/Telegram_bot)
 
 ### Selenium
 Python 터미널에서 아래 명령어를 입력하면 해당 모듈을 다운받을 수 있음. 
