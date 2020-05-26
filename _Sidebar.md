@@ -2,5 +2,6 @@
 - [[프로젝트]]
   - [[PyQt5]]
   - [[Telegram_bot]]
+  - [[Selenium]]
   - [[Commit]]
   - [[Branch]]
