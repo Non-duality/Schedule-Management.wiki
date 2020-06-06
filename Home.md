@@ -1,28 +1,16 @@
 ---------
 # 오픈소스 프로젝트
-### 원본 오픈소스 Git Hub 주소
-https://github.com/TutorGo/DayManagement
+## 원본 오픈소스 Git Hub 주소
+원본 오픈소스의 Git Hub 저장소 주소입니다.  
+[Git Hub] https://github.com/TutorGo/DayManagement
+## 프로젝트
+**원활한 프로젝트 협업**을 위해 **Commit, Branch**에 대한 규칙을 정해야 합니다.  
+아래의 주소로 이 프로젝트에 사용된 규칙들을 볼 수 있습니다.  
+
+[Project] https://github.com/Non-duality/Schedule-Management/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8
 ## 사용된 Python 모듈
-### ■ PyQt5
-Python 터미널에서 아래 명령어를 입력하면 해당 모듈을 다운받을 수 있음. 
-```
-pip install PyQt5
-```
-[PyQt5 한국어 위키 주소] (https://wikidocs.net/book/2165)  
-[PyQt5 ?] (https://github.com/Non-duality/Schedule-Management/wiki/PyQt5)
+해당 프로젝트를 위해 여러개의 **Python 모듈**을 사용했습니다.  
+아래의 주소로 이 프로젝트에 사용된 모듈을 확인 하실 수 있습니다.  
 
-### ■ Telegram_bot
-Python 터미널에서 아래 명령어를 입력하면 해당 모듈을 다운받을 수 있음. 
-```
-pip install python-telegram-bot
-```
-[Telegram_bot github 주소] (https://github.com/python-telegram-bot/python-telegram-bot)  
-[Telegram_bot ?] (https://github.com/Non-duality/Schedule-Management/wiki/Telegram_bot)
+[Module] https://github.com/Non-duality/Schedule-Management/wiki/%EC%82%AC%EC%9A%A9%EB%90%9C-%EB%AA%A8%EB%93%88
 
-### ■ Selenium
-Python 터미널에서 아래 명령어를 입력하면 해당 모듈을 다운받을 수 있음. 
-```
-pip install selenium
-```
-[Selenium 영문 위키 주소] (https://selenium-python.readthedocs.io/)  
-[Selenium ?] (https://github.com/Non-duality/Schedule-Management/wiki/Selenium)
