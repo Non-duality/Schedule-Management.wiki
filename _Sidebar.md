@@ -6,3 +6,4 @@
   - [[PyQt5]]
   - [[Telegram_bot]]
   - [[Selenium]]
+  - [[pickle]]
